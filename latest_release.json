@@ -1,0 +1,10 @@
+{
+  "version": "8.2",
+  "build_hash": "88EFB69D9F47F3A7",
+  "title": "🚀 Bản Nâng Cấp Tinh AI v8.2 — Hệ Thống Tự Động Cập Nhật Online Qua GitHub (Đồng Bộ 100% Admin ↔ Khách Hàng)",
+  "notes": "• [Đa Luồng Ảnh → Video] Thêm nút 🗑️ Xóa trên từng luồng và nút 'Xóa Tất Cả (Làm Video Mới)'; reset sạch frame/video cũ khi chạy mẻ mới, không ghép ảnh góc dưới phải.\n• [Clone Video] Tự động xuất toàn bộ frame khớp đúng thời lượng video gốc (VD: video 6 giây -> xuất đủ 6 frame chuẩn chỉnh).\n• [Thư Viện] Sắp xếp theo thời gian mới nhất (updated_at DESC, seq ASC) và chống trùng lặp.\n• [Đồng bộ toàn bộ gói Windows & macOS] Cập nhật két sắt nhân lõi mới nhất trên mọi phiên bản.",
+  "cloud_url": "",
+  "published_at": 1796125368.3574257,
+  "published_str": "2026-12-01 18:42:48",
+  "auto_apply": true
+}
