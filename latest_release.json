@@ -1,10 +1,10 @@
 {
-  "version": "8.2",
-  "build_hash": "88EFB69D9F47F3A7",
-  "title": "🚀 Bản Nâng Cấp Tinh AI v8.2 — Hệ Thống Tự Động Cập Nhật Online Qua GitHub (Đồng Bộ 100% Admin ↔ Khách Hàng)",
-  "notes": "• [Đa Luồng Ảnh → Video] Thêm nút 🗑️ Xóa trên từng luồng và nút 'Xóa Tất Cả (Làm Video Mới)'; reset sạch frame/video cũ khi chạy mẻ mới, không ghép ảnh góc dưới phải.\n• [Clone Video] Tự động xuất toàn bộ frame khớp đúng thời lượng video gốc (VD: video 6 giây -> xuất đủ 6 frame chuẩn chỉnh).\n• [Thư Viện] Sắp xếp theo thời gian mới nhất (updated_at DESC, seq ASC) và chống trùng lặp.\n• [Đồng bộ toàn bộ gói Windows & macOS] Cập nhật két sắt nhân lõi mới nhất trên mọi phiên bản.",
+  "version": "8.3",
+  "build_hash": "1D31BD7D6823F527",
+  "title": "🚀 Bản Nâng Cấp Lớn Tinh AI v8.3 — Turbo HMA VPN, Phim Dài Liền Mạch & Tự Động Phục Hồi Prompt",
+  "notes": "• [HMA VPN & Google Chrome Chuẩn Chỉnh] Tương thích 100% HMA VPN tốc độ cao, lá chắn bảo vệ Cookie chống rò IP Việt Nam, và mở thẳng Google Chrome tự đồng bộ phiên LIVE.\n• [Turbo Đa Luồng Siêu Tốc] Giữ kết nối ấm (Warm Pool 0.05s) bắn thẳng Prompt tức thì, tải video/ảnh song song mượt gấp 3 lần.\n• [Phim Dài 10s → 20 Phút & Tự Động Gửi Lại Prompt] Chia lô viết đủ 60–120 cảnh chi tiết, tự động phát hiện lỗi/từ chối ảnh trong 2 giây và tự động tối ưu bắn lại câu lệnh ngay lập tức, nối phim liền mạch 100%.\n• [Đồng Bộ 100% Với Bản Admin] Cập nhật toàn bộ tính năng qua mục Cài đặt hoặc tự động ngay khi kích hoạt Key.",
   "cloud_url": "",
-  "published_at": 1796125368.3574257,
-  "published_str": "2026-12-01 18:42:48",
+  "published_at": 1796299564.475767,
+  "published_str": "2026-12-03 19:06:04",
   "auto_apply": true
 }
