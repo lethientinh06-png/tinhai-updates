@@ -1,10 +1,10 @@
 {
   "version": "9.4",
-  "build_hash": "11D3C12E9A919846",
+  "build_hash": "804FB8E3CE3756BE",
   "title": "🚀 Bản Nâng Cấp Tinh AI v9.4 — Luân Phiên Chuẩn TK #1, Remix 90% & Sửa Tải Video Muse AI",
   "notes": "• [Ưu Tiên Tài Khoản #1 & Chia Luồng Phim Dài Đồng Nhất] Video/ảnh đơn luôn gửi TK #1 trước (chỉ đổi sang TK #2 → #3 nếu lỗi); phim dài nhiều phân cảnh tự chia frame đa tài khoản, ghim đúng session & giữ nguyên ảnh tham chiếu để đồng nhất 100%.\n• [Sửa Tải Video Thật Từ Muse AI] Tự động kết nối lại khi ngắt phiên, fallback tải CDN 90s đa luồng & chống rơi sang video nền tím giả.\n• [Remix Video Đối Thủ 90% + Đổi Nhân Vật & Bối Cảnh Riêng] Nhận link & file .mp4/.mov trực tiếp, khóa 90% hành động/cử chỉ gốc và thay thế nhân vật + bối cảnh riêng.\n• [Prompt Tùy Ý & Tốc Độ Turbo] Bật/tắt Prompt tùy ý 20s–20 phút, pre-warm song song & đồng bộ toàn bộ bản Khách hàng.",
   "cloud_url": "",
-  "published_at": 1797152705.4343836,
-  "published_str": "2026-12-13 16:05:05",
+  "published_at": 1797153340.656885,
+  "published_str": "2026-12-13 16:15:40",
   "auto_apply": true
 }
